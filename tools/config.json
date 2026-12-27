@@ -1,0 +1,33 @@
+{
+ "n": 5083,
+ "name": "Ink Techniques Guide",
+ "function": "Interactive ink techniques guide with educational guidance, myths and truths and FAQs",
+ "palette": "#8be9fd",
+ "layout": "atelier",
+ "port": 50830,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (inked pages)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M78 16 q10 26-6 44 l-30 34 q-6 6-12 2 q-4-6 2-12 l34-30 q18-16 12-38 Z\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"36\" cy=\"88\" r=\"5\" fill=\"#8be9fd\"/><path d=\"M22 104 q20-8 40 0\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
